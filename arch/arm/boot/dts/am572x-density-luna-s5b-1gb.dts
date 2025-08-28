@@ -8,7 +8,7 @@
 
 #include "am57xx-density-luna-io.dtsi"      /* Luna I/O - based on am572x-phycore-som.dtsi */
 #include "am57xx-density-luna.dtsi"         /* Luna Base - based on am572x-ksp-5015.dtsi */
-#include "cmem-dra72x.dtsi"                 /* cmem for dsp/eve */
+// #include "cmem-dra72x.dtsi"                 /* cmem for dsp/eve */
 
 / {
 	model = "Density Luna with 1GiB DDR3, Industrial Temp";
@@ -32,24 +32,24 @@
 
 /* DSP 1 */
 &dsp1 {
-	status = "okay";
+	status = "disabled";
 };
 
 &dsp1_cma_pool {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu0_dsp1 {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu1_dsp1 {
-	status = "okay";
+	status = "disabled";
 };
 
 /* DSP 2 */
 &dsp2 {
-	status = "okay";
+	status = "disabled";
 	memory-region = <&dsp2_cma_pool>;
 	mboxes = <&mailbox6 &mbox_dsp2_ipc3x>;
 	timers = <&timer6>;
@@ -57,41 +57,41 @@
 };
 
 &dsp2_cma_pool {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu0_dsp2 {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu1_dsp2 {
-	status = "okay";
+	status = "disabled";
 };
 
 /* IPU 1 */
 &ipu1 {
-	status = "okay";
+	status = "disabled";
 };
 
 &ipu1_cma_pool {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu_ipu1 {
-	status = "okay";
+	status = "disabled";
 };
 
 /* IPU 2 */
 &ipu2 {
-	status = "okay";
+	status = "disabled";
 };
 
 &ipu2_cma_pool {
-	status = "okay";
+	status = "disabled";
 };
 
 &mmu_ipu2 {
-	status = "okay";
+	status = "disabled";
 };
 
 /* SPI */

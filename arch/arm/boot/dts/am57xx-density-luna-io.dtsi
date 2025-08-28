@@ -393,14 +393,14 @@
 					regulator-boot-on;
 				};
 
-				smps45_reg: smps45 {
-					/* VDD_DSPEVE, VDD_IVA, VDD_GPU */
-					regulator-name = "smps45";
-					regulator-min-microvolt = <850000>;
-					regulator-max-microvolt = <1150000>;
-					regulator-always-on;
-					regulator-boot-on;
-				};
+				//smps45_reg: smps45 {
+				//	/* VDD_DSPEVE, VDD_IVA, VDD_GPU */
+				//	regulator-name = "smps45";
+				//	regulator-min-microvolt = <850000>;
+				//	regulator-max-microvolt = <1150000>;
+				//	regulator-always-on;
+				//	regulator-boot-on;
+				//};
 
 				smps6_reg: smps6 {
 					/* VDD_CORE */
