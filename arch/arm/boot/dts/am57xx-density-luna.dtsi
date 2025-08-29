@@ -43,22 +43,22 @@
 
 	i2c3_pins_default: i2c3_pins_default {
 		pinctrl-single,pins = <
-			0x378 (PIN_INPUT_PULLUP | MUX_MODE2)	/* gpio6_11.i2c3_scl */
 			0x374 (PIN_INPUT_PULLUP | MUX_MODE2)	/* gpio6_10.i2c3_sda */
+			0x378 (PIN_INPUT_PULLUP | MUX_MODE2)	/* gpio6_11.i2c3_scl */
 		>;
 	};
 
 	i2c3_pins_sleep: i2c3_pins_sleep {
 		pinctrl-single,pins = <
-			0x378 (PIN_INPUT | MUX_MODE15)
 			0x374 (PIN_INPUT | MUX_MODE15)
+			0x378 (PIN_INPUT | MUX_MODE15)
 		>;
 	};
 
 	i2c4_pins_default: i2c4_pins_default {
 		pinctrl-single,pins = <
-			0x40 (PIN_INPUT_PULLUP | MUX_MODE7)	/* gpmc_a0.i2c4_scl */
 			0x44 (PIN_INPUT_PULLUP | MUX_MODE7)	/* gpmc_a1.i2c4_sda */
+			0x40 (PIN_INPUT_PULLUP | MUX_MODE7)	/* gpmc_a0.i2c4_scl */
 		>;
 	};
 
